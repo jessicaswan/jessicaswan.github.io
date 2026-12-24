@@ -9,7 +9,7 @@ profile:
   image: Jessica_Wan_CSEi.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Postdoctoral Research Fellow</p>
+    <p>Postdoctoral Fellow</p>
     <p>jesswan(at)uchicago(dot)edu</p>
     <p><em>she/her</em></p>
 
