@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Postdoctoral Research Fellow</p>
-    <p>jesswan(at)uchicago.edu</p>
+    <p>jesswan(at)uchicago(dot)edu</p>
     <p><em>she/her</em></p>
 
 news: true # includes a list of news items
